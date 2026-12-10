@@ -178,6 +178,87 @@ h2 {
     line-height: 2.1;
 }
 
+.menu {
+    max-width: none;
+    border-top: 1px solid var(--line);
+}
+
+.page-link {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.page-link:hover {
+    background: var(--accent);
+    color: var(--paper);
+}
+
+.page-link:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.page-return {
+    padding: 0 24px 40px;
+    text-align: center;
+}
+
+.menu-table-wrap {
+    margin-bottom: 32px;
+    overflow-x: auto;
+}
+
+.menu-table-wrap:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.menu-table {
+    width: 100%;
+    min-width: 480px;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.menu-table caption {
+    padding: 0 0 12px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.menu-table th {
+    background: var(--background);
+}
+
+.menu-table td:nth-child(2) {
+    white-space: nowrap;
+}
+
+.menu-table tbody tr:nth-child(even) {
+    background: #f8f6f0;
+}
+
+.menu .menu-note {
+    font-size: 13px;
+    color: var(--muted);
+}
+
 .features {
     border-top: 1px solid var(--line);
 }
