@@ -12,6 +12,90 @@
     box-sizing: border-box;
 }
 
+.site-footer {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.home-page + .site-footer {
+    max-width: 1200px;
+}
+
+.site-footer p {
+    margin: 0 0 12px;
+}
+
+.site-footer .footer-name {
+    color: var(--text);
+    font-family: Georgia, "Yu Mincho", serif;
+    font-size: 24px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin: 20px 0;
+}
+
+.footer-nav a {
+    color: var(--accent);
+    text-underline-offset: 4px;
+}
+
+.footer-nav a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.site-footer .footer-note {
+    max-width: 620px;
+    margin: 0 auto 16px;
+    font-size: 12px;
+}
+
+.site-footer .related-links {
+    margin-top: 24px;
+    padding: 24px 0 12px;
+}
+
+.site-footer .related-links h2 {
+    border: none;
+    padding: 0;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.site-footer .related-links ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 24px;
+}
+
+.site-footer .link-note {
+    font-size: 12px;
+}
+
+.shop-page .shop-info {
+    padding: 32px clamp(24px, 5vw, 48px);
+}
+
+.shop-page .opening-highlight {
+    max-width: 400px;
+    margin: 0 auto 32px;
+}
+
+.shop-page .shop-detail-row {
+    grid-template-columns: minmax(90px, 1fr) 3fr;
+    font-size: 15px;
+}
+
 body {
     margin: 0;
     padding: 64px 24px;
@@ -150,12 +234,59 @@ body {
 }
 
 .shop-details dt {
-    margin-top: 14px;
+    margin: 0;
     font-weight: bold;
 }
 
 .shop-details dd {
-    margin: 2px 0 0;
+    margin: 0;
+}
+
+.opening-highlight {
+    display: grid;
+    gap: 4px;
+    padding: 20px 12px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.opening-highlight strong {
+    color: var(--text);
+    font-size: 28px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}
+
+.closed-day {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.shop-info h3 {
+    margin-top: 28px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--line);
+}
+
+.shop-detail-row {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.shop-detail-row dt {
+    color: var(--muted);
+    font-weight: normal;
 }
 
 .related-links ul {
