@@ -100,6 +100,67 @@ body {
     color: #fffdf8;
 }
 
+.home-page {
+    max-width: 1200px;
+}
+
+.two-column-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    align-items: start;
+    gap: 32px;
+    padding: 40px 32px;
+}
+
+.main-column,
+.sidebar {
+    min-width: 0;
+}
+
+.main-column > .story {
+    max-width: none;
+    padding: 0 0 36px;
+}
+
+.main-column > .features {
+    padding-top: 32px;
+    padding-bottom: 0;
+}
+
+.sidebar {
+    position: sticky;
+    top: 24px;
+    background: var(--background);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+.sidebar .menu {
+    padding: 24px;
+    border-top: none;
+}
+
+.sidebar p,
+.sidebar .page-link {
+    font-size: 14px;
+}
+
+.sidebar .page-link {
+    width: 100%;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .two-column-layout {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+    }
+
+    .sidebar {
+        position: static;
+    }
+}
+
 @media (max-width: 600px) {
     .page-header.hero {
         min-height: 440px;

@@ -8,7 +8,7 @@
 </head>
 <body>
     <!-- cafe Komorebiのwebsiteをステップごとに実装する-->
-    <main class="cafe-introduction">
+    <main class="cafe-introduction home-page">
     <header class="page-header hero">
         <div class="hero-slides" aria-hidden="true">
             <img class="hero-slide is-active" src="cafe-photo/ogasuta458A7704_TP_V.jpg" alt="" fetchpriority="high">
@@ -24,6 +24,8 @@
         <p class="catchphrase">日常に、ちょっとした余白を。</p>
         </div>
     </header>
+    <div class="two-column-layout">
+    <div class="main-column">
     <section class="story" aria-labelledby="story-title">
     <h2 id="story-title">私たちのお店について</h2>
     <p>Cafe KOMOREBIは、日々の忙しさから少し離れ、自分らしい時間を過ごしていただくための小さなカフェです。</p>
@@ -65,11 +67,15 @@
             </li>
         </ul>
     </section>
+    </div>
+    <aside class="sidebar" aria-labelledby="menu-title">
     <section class="story menu" aria-labelledby="menu-title">
         <h2 id="menu-title">メニューと価格</h2>
         <p>こだわりのコーヒーや手作りスイーツ、季節のお食事をご用意しています。商品と価格は、メニュー専用ページでご覧いただけます。</p>
         <a class="page-link" href="menu.html">メニュー・価格の一覧を見る →</a>
     </section>
+    </aside>
+    </div>
     </main>
     <script>
         const slides = [...document.querySelectorAll('.hero-slide')];
