@@ -9,20 +9,21 @@
 <body>
     <!-- cafe Komorebiのwebsiteをステップごとに実装する-->
     <main class="cafe-introduction">
-    <header class="page-header">
+    <header class="page-header hero">
+        <div class="hero-slides" aria-hidden="true">
+            <img class="hero-slide is-active" src="cafe-photo/ogasuta458A7704_TP_V.jpg" alt="" fetchpriority="high">
+            <img class="hero-slide" src="cafe-photo/ogasuta458A7738_TP_V.jpg" alt="">
+            <img class="hero-slide" src="人物その他リサイズ/焼き菓子を飾るカフェのひととき.jpg" alt="">
+            <video class="hero-slide" id="hero-video" muted playsinline preload="metadata" poster="cafe-photo/ogasuta458A7704_TP_V.jpg" tabindex="-1">
+                <source src="サイホン抽出動画.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
         <p class="eyebrow">COFFEE &amp; HOMEMADE SWEETS</p>
         <h1>Cafe KOMOREBI<span>（カフェ こもれび）</span></h1>
         <p class="catchphrase">日常に、ちょっとした余白を。</p>
+        </div>
     </header>
-    <figure class="cafe-photo">
-        <img
-            src="cafe-photo/ogasuta458A7704_TP_V.jpg"
-            alt="木のカウンターとテーブル席、観葉植物が並び、窓からやわらかな光が差し込むカフェの店内"
-            width="1600"
-            height="1066"
-        >
-        <figcaption>木のぬくもりと、窓から差し込むやわらかな光。</figcaption>
-    </figure>
     <section class="story" aria-labelledby="story-title">
     <h2 id="story-title">私たちのお店について</h2>
     <p>Cafe KOMOREBIは、日々の忙しさから少し離れ、自分らしい時間を過ごしていただくための小さなカフェです。</p>
@@ -65,8 +66,64 @@
         </ul>
     </section>
     </main>
+    <script>
+        const slides = [...document.querySelectorAll('.hero-slide')];
+        const video = document.getElementById('hero-video');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let current = 0;
+        let timer;
+
+        function scheduleNext(delay = 8000) {
+            clearTimeout(timer);
+            timer = setTimeout(nextSlide, delay);
+        }
+
+        function nextSlide() {
+            if (reducedMotion.matches || document.hidden) return;
+            video.pause();
+            slides[current].classList.remove('is-active');
+            current = (current + 1) % slides.length;
+            slides[current].classList.add('is-active');
+            if (slides[current] === video) {
+                video.currentTime = 0;
+                video.muted = true;
+                video.play().catch(() => scheduleNext());
+                scheduleNext(15000);
+            } else {
+                scheduleNext();
+            }
+        }
+
+        video.addEventListener('ended', () => scheduleNext(2000));
+        video.addEventListener('error', () => {
+            if (slides[current] === video) scheduleNext(2000);
+        });
+
+        function syncPlayback() {
+            clearTimeout(timer);
+            video.pause();
+            if (reducedMotion.matches) {
+                slides[current].classList.remove('is-active');
+                current = 0;
+                slides[0].classList.add('is-active');
+            } else if (!document.hidden) {
+                if (slides[current] === video) {
+                    video.play().catch(() => {});
+                    scheduleNext(15000);
+                } else {
+                    scheduleNext();
+                }
+            }
+        }
+
+        reducedMotion.addEventListener('change', syncPlayback);
+        document.addEventListener('visibilitychange', syncPlayback);
+        syncPlayback();
+    </script>
 </body>
 </html>
+
+
 
 
 
