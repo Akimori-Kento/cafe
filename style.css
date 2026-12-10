@@ -1,5 +1,7 @@
 ﻿:root {
     color-scheme: light;
+    --font-body: "Hiragino Maru Gothic ProN", "BIZ UDPGothic", "Meiryo", sans-serif;
+    --font-heading: "Yu Mincho", "Hiragino Mincho ProN", "BIZ UDPMincho", serif;
     --background: #f3f0e8;
     --paper: #fffdf8;
     --text: #343e34;
@@ -51,7 +53,7 @@
 
 .site-footer .footer-name {
     color: var(--text);
-    font-family: Georgia, "Yu Mincho", serif;
+    font-family: Georgia, var(--font-heading);
     font-size: 24px;
 }
 
@@ -121,7 +123,9 @@ body {
     padding: 64px 24px;
     background: var(--background);
     color: var(--text);
-    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+    font-family: var(--font-body);
+    letter-spacing: 0.025em;
+    line-break: strict;
     line-height: 2;
     overflow-wrap: anywhere;
 }
@@ -372,18 +376,18 @@ body {
 }
 h1 {
     margin: 0;
-    font-family: Georgia, "Yu Mincho", serif;
+    font-family: Georgia, var(--font-heading);
     font-size: clamp(28px, 5vw, 46px);
     font-weight: normal;
     line-height: 1.5;
-    letter-spacing: 0.03em;
+    letter-spacing: 0.06em;
 }
 
 h1 span {
     display: block;
     margin-top: 10px;
     color: var(--muted);
-    font-family: "Yu Gothic", sans-serif;
+    font-family: var(--font-body);
     font-size: 14px;
     letter-spacing: 0.1em;
 }
@@ -391,7 +395,7 @@ h1 span {
 .catchphrase {
     margin: 28px 0 0;
     color: var(--accent);
-    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-family: var(--font-heading);
     font-size: 18px;
     letter-spacing: 0.1em;
 }
@@ -424,16 +428,18 @@ h1 span {
 h2 {
     margin: 0 0 28px;
     padding-left: 16px;
-    border-left: 3px solid #7a8767;
+    border-left: 3px solid #b77949;
+    font-family: var(--font-heading);
+    letter-spacing: 0.06em;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.6;
 }
 
 .story p {
     margin: 0 0 24px;
     font-size: 16px;
-    line-height: 2.1;
+    line-height: 2.2;
 }
 
 .menu {
@@ -561,6 +567,9 @@ h2 {
 }
 
 .feature-list h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    letter-spacing: 0.035em;
     margin: 0 0 8px;
     font-size: 18px;
     line-height: 1.7;
@@ -618,5 +627,6 @@ h2 {
         font-size: 16px;
     }
 }
+
 
 
