@@ -12,6 +12,26 @@
     box-sizing: border-box;
 }
 
+.subpage-photo {
+    margin: 0;
+    padding: 28px clamp(16px, 4vw, 40px);
+}
+
+.subpage-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.subpage-photo figcaption {
+    margin-top: 12px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
 .site-footer {
     max-width: 900px;
     margin: 0 auto;
