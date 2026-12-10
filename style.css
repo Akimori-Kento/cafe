@@ -128,11 +128,57 @@ body {
 }
 
 .sidebar {
-    position: sticky;
-    top: 24px;
+    position: static;
     background: var(--background);
     border: 1px solid var(--line);
     border-radius: 6px;
+}
+
+.sidebar-section {
+    padding: 24px;
+    border-top: 1px solid var(--line);
+}
+
+.sidebar-section h3 {
+    font-size: 15px;
+    margin: 20px 0 12px;
+}
+
+.shop-details {
+    margin: 0;
+    font-size: 14px;
+}
+
+.shop-details dt {
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.shop-details dd {
+    margin: 2px 0 0;
+}
+
+.related-links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.related-links a {
+    display: block;
+    padding: 10px 0;
+    color: var(--accent);
+    text-underline-offset: 4px;
+}
+
+.related-links a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.sidebar .link-note {
+    font-size: 12px;
+    color: var(--muted);
 }
 
 .sidebar .menu {
