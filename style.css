@@ -630,3 +630,364 @@ h2 {
 
 
 
+
+/* サブページ：写真よりも情報を探しやすい構成にする */
+.subpage {
+    color: #3e2e24;
+    background: #fffdf8;
+    font-family: "BIZ UDPGothic", "Meiryo", sans-serif;
+    letter-spacing: 0.015em;
+}
+
+.subpage .page-header {
+    padding: 36px 28px;
+    background: #f5eadb;
+}
+
+.subpage .page-header h1 {
+    font-size: clamp(28px, 4vw, 38px);
+}
+
+.subpage .subpage-photo img {
+    max-height: 280px;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+.subpage .subpage-photo {
+    padding-bottom: 20px;
+}
+
+.category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 32px;
+}
+
+.category-nav a {
+    padding: 8px 14px;
+    background: #f3e5d3;
+    border: 1px solid #cbb295;
+    border-radius: 6px;
+    color: #593b25;
+    font-size: 14px;
+    text-underline-offset: 4px;
+}
+
+.category-nav a:focus-visible {
+    outline: 3px solid #795c3b;
+    outline-offset: 3px;
+}
+
+.menu-page .menu-table {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.menu-page .menu-table caption {
+    padding: 12px 0;
+    color: #593b25;
+    font-size: 20px;
+    scroll-margin-top: 24px;
+}
+
+.menu-page .menu-table th {
+    background: #eaddcb;
+    color: #3e2e24;
+}
+
+.menu-page .menu-table th,
+.menu-page .menu-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #d8c4ac;
+}
+
+.menu-page .menu-table td:first-child {
+    font-weight: bold;
+}
+
+.menu-page .menu-table td:nth-child(2) {
+    color: #593b25;
+    font-variant-numeric: tabular-nums;
+}
+
+.menu-page .menu-table tbody tr:nth-child(even) {
+    background: #faf2e7;
+}
+
+.shop-page .shop-info h3 {
+    padding: 12px 16px;
+    background: #eaddcb;
+    border: none;
+    border-radius: 6px;
+    color: #3e2e24;
+    font-size: 18px;
+}
+
+.shop-page .shop-details {
+    border: 1px solid #d8c4ac;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.shop-page .shop-detail-row {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+    font-size: 16px;
+    line-height: 1.9;
+    border-color: #d8c4ac;
+}
+
+.shop-page .shop-detail-row:last-child {
+    border-bottom: none;
+}
+
+.shop-page .shop-detail-row:nth-child(even) {
+    background: #faf2e7;
+}
+
+.shop-page .shop-detail-row dt {
+    color: #593b25;
+    font-weight: bold;
+}
+
+.shop-page .opening-highlight {
+    background: #f5eadb;
+    border-color: #cbb295;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .subpage .story,
+    .shop-page .shop-info {
+        padding: 24px 16px;
+    }
+
+    .subpage .subpage-photo img {
+        max-height: 200px;
+    }
+
+    .menu-page .menu-table {
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    .menu-page .menu-table th,
+    .menu-page .menu-table td {
+        padding: 12px 6px;
+    }
+
+    .menu-page .menu-table td:first-child {
+        width: 35%;
+    }
+
+    .shop-page .shop-detail-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        font-size: 15px;
+    }
+}
+
+/* 文字の優先順位：主役 → 本文 → 補足 */
+h1,
+.subpage .page-header h1 {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    line-height: 1.5;
+}
+
+.hero h1 {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+h1 span {
+    font-size: 0.9375rem;
+}
+
+.catchphrase {
+    font-size: clamp(1.125rem, 2.4vw, 1.5rem);
+    line-height: 1.9;
+}
+
+h2 {
+    font-size: clamp(1.375rem, 2.6vw, 1.75rem);
+}
+
+.feature-list h3 {
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+.story p {
+    font-size: 1rem;
+}
+
+.main-column > .story:first-child > p:first-of-type {
+    font-size: 1.25rem;
+    line-height: 2;
+}
+
+.feature-list p {
+    font-size: 0.875rem;
+}
+
+.sidebar p {
+    font-size: 0.9375rem;
+}
+
+.feature-list--compact h3 {
+    font-size: 1.1875rem;
+}
+
+.feature-list--compact p {
+    font-size: 0.8125rem;
+}
+
+.opening-highlight strong {
+    font-size: clamp(1.875rem, 3vw, 2.25rem);
+}
+
+.sidebar h2 {
+    font-size: 1.625rem;
+}
+
+.menu-page .menu-table caption {
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+.menu-page .menu-table {
+    font-size: 0.875rem;
+}
+
+.menu-page .menu-table td:first-child,
+.menu-page .menu-table td:nth-child(2) {
+    font-size: 1rem;
+}
+
+.menu-page .menu-table td:nth-child(2) {
+    font-weight: 600;
+}
+
+/* 季節限定表は「季節・商品名・価格」の順 */
+.menu-page .menu-table-wrap:last-of-type td:first-child {
+    font-size: 0.875rem;
+    font-weight: normal;
+}
+
+.menu-page .menu-table-wrap:last-of-type td:last-child {
+    font-size: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.shop-page .shop-info h3 {
+    font-size: 1.5rem;
+}
+
+.shop-page .shop-detail-row dt {
+    font-size: 0.875rem;
+}
+
+.shop-page .shop-detail-row dd {
+    font-size: 1rem;
+}
+
+.subpage-photo figcaption,
+.menu .menu-note,
+.site-footer .footer-note,
+.site-footer .link-note {
+    font-size: 0.8125rem;
+    line-height: 1.9;
+}
+
+@media (max-width: 600px) {
+    .feature-list h3 {
+        font-size: 1.25rem;
+    }
+
+    .feature-list--compact h3 {
+        font-size: 1.125rem;
+    }
+
+    .menu-page .menu-table td:first-child,
+    .menu-page .menu-table td:nth-child(2),
+    .menu-page .menu-table-wrap:last-of-type td:last-child {
+        font-size: 0.9375rem;
+    }
+}
+
+
+/* 大きさだけに頼らず、温かい色で情報を整理 */
+h2 {
+    color: #704329;
+    border-left-color: #b87949;
+}
+
+.feature-list h3 {
+    color: #814a2d;
+    font-size: 1.25rem;
+}
+
+.feature-list li {
+    background: #faf2e7;
+    border-color: #e2ccb3;
+}
+
+.feature-list p {
+    color: #51463b;
+}
+
+.feature-list--compact li {
+    background: transparent;
+}
+
+.feature-list--compact h3 {
+    color: #795c3b;
+    font-size: 1.0625rem;
+}
+
+.main-column > .story:first-child > p:first-of-type {
+    color: #593b25;
+    font-size: 1.0625rem;
+}
+
+.opening-highlight {
+    background: #f7ead8;
+    border-color: #cfa77f;
+}
+
+.opening-highlight strong,
+.closed-day {
+    color: #814a2d;
+}
+
+.page-link {
+    background: #805033;
+    border-color: #805033;
+    color: #fffdf8;
+}
+
+.page-link:hover {
+    background: #603922;
+    color: #fffdf8;
+}
+
+.menu-page .menu-table caption {
+    color: #814a2d;
+}
+
+.menu-page .menu-table td:nth-child(2),
+.menu-page .menu-table-wrap:last-of-type td:last-child {
+    color: #814a2d;
+}
+
+.menu-page .menu-table-wrap:last-of-type td:nth-child(2) {
+    color: #3e2e24;
+}
+
+.shop-page .shop-info h3 {
+    color: #704329;
+    background: #f1dfc8;
+    font-size: 1.25rem;
+}

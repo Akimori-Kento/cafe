@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="cafe-introduction">
+    <main class="cafe-introduction subpage menu-page">
         <header class="page-header">
             <p class="eyebrow">CAFE KOMOREBI</p>
             <h1>メニューと価格</h1>
@@ -21,9 +21,17 @@
     <section class="story menu" aria-labelledby="menu-title">
         <h2 id="menu-title">メニューと価格</h2>
         <p>表示価格はすべて税込です。</p>
+        <nav class="category-nav" aria-label="メニューのカテゴリー">
+            <a href="#menu-category-1">コーヒー</a>
+            <a href="#menu-category-2">紅茶・その他</a>
+            <a href="#menu-category-3">お食事</a>
+            <a href="#menu-category-4">スイーツ</a>
+            <a href="#menu-category-5">セットメニュー</a>
+            <a href="#menu-category-6">季節限定</a>
+        </nav>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="COFFEE — コーヒーの表">
             <table class="menu-table">
-                <caption>COFFEE — コーヒー</caption>
+                <caption id="menu-category-1">COFFEE — コーヒー</caption>
                 <thead>
                     <tr>
                         <th scope="col">メニュー</th>
@@ -87,7 +95,7 @@
         </div>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="TEA &amp; DRINKS — 紅茶・その他の表">
             <table class="menu-table">
-                <caption>TEA &amp; DRINKS — 紅茶・その他</caption>
+                <caption id="menu-category-2">TEA &amp; DRINKS — 紅茶・その他</caption>
                 <thead>
                     <tr>
                         <th scope="col">メニュー</th>
@@ -146,7 +154,7 @@
         </div>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="FOOD — お食事の表">
             <table class="menu-table">
-                <caption>FOOD — お食事</caption>
+                <caption id="menu-category-3">FOOD — お食事</caption>
                 <thead>
                     <tr>
                         <th scope="col">メニュー</th>
@@ -205,7 +213,7 @@
         </div>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="SWEETS — スイーツの表">
             <table class="menu-table">
-                <caption>SWEETS — スイーツ</caption>
+                <caption id="menu-category-4">SWEETS — スイーツ</caption>
                 <thead>
                     <tr>
                         <th scope="col">メニュー</th>
@@ -269,7 +277,7 @@
         </div>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="SET MENU — セットメニューの表">
             <table class="menu-table">
-                <caption>SET MENU — セットメニュー</caption>
+                <caption id="menu-category-5">SET MENU — セットメニュー</caption>
                 <thead>
                     <tr>
                         <th scope="col">メニュー</th>
@@ -308,7 +316,7 @@
         </div>
         <div class="menu-table-wrap" tabindex="0" role="region" aria-label="SEASONAL MENU — 季節限定の表">
             <table class="menu-table">
-                <caption>SEASONAL MENU — 季節限定</caption>
+                <caption id="menu-category-6">SEASONAL MENU — 季節限定</caption>
                 <thead>
                     <tr>
                         <th scope="col">季節</th>
@@ -391,5 +399,6 @@
     </footer>
 </body>
 </html>
+
 
 
